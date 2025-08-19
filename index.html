@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento Solidario</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Slick Carousel CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Evento Solidario</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#eventos">Eventos</a></li>
+                <li><a href="#donaciones">Donaciones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 data-aos="fade-up" data-aos-duration="1000">Bienvenidos a Nuestro Evento Solidario</h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">Juntos hacemos la diferencia</p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                    <a href="#donaciones" class="btn btn-primary">Donar Ahora</a>
+                    <a href="#eventos" class="btn btn-secondary">Ver Eventos</a>
+                </div>
+            </div>
+            <div class="hero-stats" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="50">0</span>
+                    <span class="stat-label">Eventos Realizados</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="1000">0</span>
+                    <span class="stat-label">Personas Beneficiadas</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="500">0</span>
+                    <span class="stat-label">Voluntarios</span>
+                </div>
+            </div>
+        </div>
+        <a href="#blog" class="scroll-down" aria-label="Desplazarse hacia abajo">
+            <span></span>
+            <span></span>
+            <span></span>
+        </a>
+    </section>
+
+    <!-- Event Photos Slider -->
+    <section class="event-slider-section">
+        <h2>Nuestros Eventos</h2>
+        <div class="slider-container">
+            <div class="event-slider">
+                <div class="slide">
+                    <img src="img/dos.jpg" alt="Evento 1">
+                    <div class="slide-caption">Evento de Recaudación 2023</div>
+                </div>
+                <div class="slide">
+                    <img src="img/tres.jpg" alt="Evento 2">
+                    <div class="slide-caption">Campaña de Invierno</div>
+                </div>
+                <div class="slide">
+                    <img src="img/cuatro.jpg" alt="Evento 3">
+                    <div class="slide-caption">Día del Niño Solidario</div>
+                </div>
+                <div class="slide">
+                    <img src="img/cinco.jpg" alt="Evento 4">
+                    <div class="slide-caption">Maratón Benefica</div>
+                </div>
+                <div class="slide">
+                    <img src="img/siete.jpg" alt="Evento 5">
+                    <div class="slide-caption">Feria de la Solidaridad</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section">
+        <h2>Nuestro Blog</h2>
+        <div class="blog-grid">
+            <!-- Blog post example -->
+            <div class="blog-card">
+                <img src="img/seis.jpg" alt="Evento 1">
+                <div class="blog-content">
+                    <h3>Título del Evento</h3>
+                    <p class="date">15 de Agosto, 2023</p>
+                    <p>Descripción breve del evento y lo que sucedió...</p>
+                    <a href="#" class="read-more">Ver más</a>
+                </div>
+            </div>
+            <!-- More blog posts would go here -->
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="eventos" class="section">
+        <h2>Próximos Eventos</h2>
+        <div class="events-container">
+            <div class="event-card upcoming">
+                <div class="event-date">
+                    <span class="day">25</span>
+                    <span class="month">AGO</span>
+                </div>
+                <div class="event-details">
+                    <h3>Evento Próximo</h3>
+                    <p>Breve descripción del evento que está por venir...</p>
+                    <a href="#" class="btn">Más Información</a>
+                </div>
+            </div>
+            
+            <div class="event-card past">
+                <div class="event-date">
+                    <span class="day">10</span>
+                    <span class="month">AGO</span>
+                </div>
+                <div class="event-details">
+                    <h3>Evento Realizado</h3>
+                    <p>Resumen del evento que ya se realizó...</p>
+                    <a href="#" class="btn">Ver Fotos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donations Section -->
+    <section id="donaciones" class="section">
+        <h2>Haz tu Donación</h2>
+        <div class="donation-container">
+            <div class="donation-options">
+                <h3>¿Qué puedes donar?</h3>
+                <ul>
+                    <li>Alimentos no perecederos</li>
+                    <li>Ropa en buen estado</li>
+                    <li>Artículos escolares</li>
+                    <li>Artículos de higiene personal</li>
+                </ul>
+                
+                <h3>Donaciones Recientes</h3>
+                <div class="donation-list">
+                    <div class="donation-item">
+                        <span>María G.</span> donó alimentos
+                    </div>
+                    <div class="donation-item">
+                        <span>Juan P.</span> donó ropa
+                    </div>
+                </div>
+            </div>
+            
+            <div class="donation-form">
+                <h3>Donar con MercadoPago</h3>
+                <div id="mercadopago-button" class="mp-button">
+                    <!-- MercadoPago Button will be loaded here -->
+                    <p>Botón de donación con MercadoPago</p>
+                </div>
+                <p class="note">Todas las donaciones son seguras y se procesan a través de MercadoPago</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p><i class="fas fa-envelope"></i> info@eventosolidario.com</p>
+                <p><i class="fas fa-phone"></i> +123 456 7890</p>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Evento Solidario. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <!-- MercadoPago SDK -->
+    <script src="https://sdk.mercadopago.com/js/v2"></script>
+</body>
+</html>
